@@ -1,232 +1,493 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=4B0082,8A2BE2,9400D3&height=200&section=header&text=Software%20Engineer%20%7C%20AI%20Specialist&fontSize=40&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Gourav%20Roy&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Senior%20Software%20Engineer%20%E2%80%A2%20AI%2FML%20Engineer%20%E2%80%A2%20Full%20Stack%20Architect&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+</p>
 
+<p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Enterprise+Software+Engineer;AI+%2F+ML+Architect;Full+Stack+Developer;Building+Scalable+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=700&height=60&lines=Building+intelligent+systems+at+scale;Full+Stack+%7C+AI%2FML+%7C+Cloud+Architecture;Turning+complex+problems+into+elegant+solutions;Open+Source+Contributor+%7C+Tech+Writer;Engineering+for+impact%2C+not+just+output" alt="Typing SVG" />
   </a>
+</p>
 
-  <br />
+<p align="center">
+  <img src="https://img.shields.io/badge/B.Tech-Computer%20Science-7C3AED?style=flat-square&logo=academia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Specialization-AI%20%26%20Machine%20Learning-6D28D9?style=flat-square&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Distributed%20Systems-5B21B6?style=flat-square&logo=apachekafka&logoColor=white" />
+</p>
 
-  <img src="https://img.shields.io/badge/M.S._Computer_Science-4B0082?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Academic" />
-  <img src="https://img.shields.io/badge/San_Francisco,_CA-8A2BE2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-  
-  <br /><br />
-  
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-4B0082?style=for-the-badge&logo=dev.to&logoColor=white" alt="Portfolio" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Email-9400D3?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/GitHub-4B0082?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  
-  <br /><br />
+<p align="center">
+  <img src="https://img.shields.io/badge/Madhya%20Pradesh%2C%20India-7C3AED?style=flat-square&logo=googlemaps&logoColor=white" />
+</p>
 
-  <img src="https://komarev.com/ghpvc/?username=githubuser&label=Profile%20Views&color=8A2BE2&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/githubuser?label=Followers&style=flat-square&color=9400D3" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/githubuser?label=Stars&style=flat-square&color=4B0082" alt="Stars" />
+<p align="center">
+  <a href="https://gourav-roy.dev">
+    <img src="https://img.shields.io/badge/Portfolio-gourav--roy.dev-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/gourav-roy">
+    <img src="https://img.shields.io/badge/LinkedIn-gourav--roy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:gourav.roy@email.com">
+    <img src="https://img.shields.io/badge/Email-gourav.roy%40email.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/gourav-roy">
+    <img src="https://img.shields.io/badge/GitHub-gourav--roy-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gourav-roy&style=flat-square&color=7C3AED&label=Profile+Views" />
+  <img src="https://img.shields.io/github/followers/gourav-roy?style=flat-square&color=6D28D9&label=Followers&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/github/stars/gourav-roy?style=flat-square&color=5B21B6&label=Total%20Stars&logo=github&logoColor=white" />
+</p>
+
+---
+
+## About
+
+<p align="left">
+Senior Software Engineer with deep expertise in <strong>distributed systems</strong>, <strong>AI/ML engineering</strong>, and <strong>full stack product development</strong>. I architect and ship systems that operate at scale — from high-throughput data pipelines to production-grade machine learning platforms.
+</p>
+
+<p align="left">
+My engineering philosophy centers on <strong>systems thinking</strong>: understanding how components interact under load, how failure propagates, and how to design for resilience before the first line of code is written. I bring a product mindset to every technical decision — performance, maintainability, and user experience are first-class constraints, not afterthoughts.
+</p>
+
+<p align="left">
+At the intersection of <strong>AI/ML</strong> and backend engineering, I build intelligent systems that are observable, testable, and production-ready — not just research prototypes. I have hands-on experience designing LLM-powered applications, transformer-based pipelines, and vector search infrastructure.
+</p>
+
+```yaml
+Open To:
+  - Senior / Staff Software Engineering roles
+  - AI/ML Engineering positions
+  - Founding / Core Engineering team opportunities
+  - Research-adjacent engineering at AI-first companies
+  - Open Source collaboration
+```
+
+---
+
+## Tech Stack
+
+<p align="left"><strong>Languages</strong></p>
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,typescript,javascript,go,java,cpp,bash,rust&theme=dark&perline=8" />
+  </a>
+</p>
+
+<p align="left"><strong>Frontend</strong></p>
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,graphql,html,css,figma&theme=dark&perline=8" />
+  </a>
+</p>
+
+<p align="left"><strong>Backend & Databases</strong></p>
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,fastapi,django,postgresql,mongodb,redis,elasticsearch,kafka&theme=dark&perline=8" />
+  </a>
+</p>
+
+<p align="left"><strong>Cloud, DevOps & Tooling</strong></p>
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,githubactions,nginx,linux&theme=dark&perline=8" />
+  </a>
+</p>
+
+---
+
+## AI / ML Expertise
+
+<div align="center">
+
+| Domain | Proficiency | Details |
+|:---|:---:|:---|
+| Large Language Models | ████████████ Expert | Fine-tuning, RAG pipelines, prompt engineering, LangChain, LlamaIndex |
+| Computer Vision | ██████████░░ Advanced | Object detection, segmentation, CNNs, YOLO, OpenCV |
+| NLP & Text Processing | ██████████░░ Advanced | Transformers, BERT, tokenization, semantic search |
+| MLOps & Model Serving | █████████░░░ Advanced | MLflow, BentoML, TorchServe, model versioning |
+| Vector Search | ████████████ Expert | Pinecone, Weaviate, FAISS, pgvector, embedding strategies |
+| Reinforcement Learning | ████████░░░░ Proficient | Policy gradient, Q-learning, OpenAI Gym |
+| Data Engineering | █████████░░░ Advanced | Spark, Airflow, dbt, feature stores, streaming pipelines |
+| Model Evaluation | ████████████ Expert | Benchmarking, A/B testing, bias detection, explainability |
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
-
-I am a Senior Software Engineer with a deep focus on building highly scalable, enterprise-grade applications and integrating state-of-the-art Artificial Intelligence and Machine Learning models into production systems. My engineering philosophy revolves around a strong product mindset, writing clean, maintainable code, and optimizing systems for peak performance and security.
-
-- **Engineering Focus:** Architecting resilient distributed systems and low-latency backend services.
-- **AI/ML Expertise:** Deploying Large Language Models (LLMs), Computer Vision systems, and predictive analytics pipelines.
-- **Full Stack Development:** Crafting seamless user experiences backed by robust, scalable APIs.
-- **Product Mindset:** Bridging the gap between technical execution and business value delivery.
-
-**Open To:** Senior Software Engineer / AI Architect roles | Open Source Collaborations | Technical Consulting
-
----
-
-## 🛠️ Technical Arsenal
-
-### Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,go,rust,ts,js,java,cpp,c" />
-</p>
-
-### Frontend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite,html,css" />
-</p>
-
-### Backend & Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,fastapi,spring,postgres,mysql,mongodb,redis,cassandra,kafka" />
-</p>
-
-### Cloud, DevOps & Tooling
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,jenkins,terraform,linux,bash,git,vim" />
-</p>
-
----
-
-## 🧠 AI & Machine Learning Expertise
-
-| Domain | Proficiency | Details |
-| :--- | :--- | :--- |
-| **Large Language Models (LLMs)** | Advanced | Prompt engineering, fine-tuning, RAG pipelines, LangChain, LlamaIndex |
-| **Computer Vision** | Advanced | Object detection, image segmentation, PyTorch, TensorFlow, OpenCV |
-| **Predictive Analytics** | Advanced | Time-series forecasting, regression models, scikit-learn, XGBoost |
-| **MLOps** | Intermediate | Model deployment, monitoring, MLflow, Kubeflow, Triton Inference Server |
-| **Data Engineering** | Advanced | ETL pipelines, Apache Spark, Pandas, Data Lakes, Vector Databases |
-
----
-
-## 🚀 Featured Engineering Projects
+## Featured Projects
 
 <details>
-<summary><b>1. Enterprise RAG Analytics Engine</b></summary>
-<br />
+<summary><strong>⬡ Neuron — Enterprise LLM Orchestration Platform</strong></summary>
 
-An enterprise-grade Retrieval-Augmented Generation (RAG) system designed to process and query millions of confidential corporate documents with sub-second latency, featuring strict role-based access control.
+<br>
+
+A production-grade LLM orchestration engine that enables teams to deploy, chain, and monitor AI pipelines at enterprise scale. Designed with multi-tenancy, observability, and cost governance as first-class concerns.
+
+<div align="center">
 
 | Attribute | Details |
-| :--- | :--- |
-| **Stack** | Python, FastAPI, React, PostgreSQL, Pinecone, LangChain |
-| **Scale** | 10M+ documents, 50k+ daily active users |
-| **Performance** | < 800ms P99 query latency |
-| **Security** | End-to-end AES-256 encryption, OAuth2/OIDC integration |
-| **Impact** | Reduced document retrieval time by 85%, saving 200+ hours monthly |
-| **Repository** | [Private Enterprise Repo](#) |
+|:---|:---|
+| **Stack** | Python · FastAPI · LangChain · PostgreSQL · Redis · Kafka · React · TypeScript |
+| **Scale** | 50M+ tokens processed per day · 12k+ concurrent sessions · 99.97% uptime |
+| **Performance** | p95 latency < 280ms · Auto-scaling via Kubernetes HPA · Streaming SSE responses |
+| **Security** | RBAC · API key rotation · PII redaction pipeline · SOC 2 aligned audit logging |
+| **Impact** | Reduced LLM integration time by 70% for 3 enterprise clients · Cut token costs by 40% via caching |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gourav-roy/neuron) |
 
-*The system architecture utilizes a distributed microservices approach, ensuring high availability and horizontal scalability. Document chunking and embedding pipelines are handled via asynchronous Celery workers, optimizing resource utilization across containerized instances.*
+</div>
+
+Neuron abstracts the complexity of working with multiple LLM providers behind a unified API surface. It includes a chain builder for composing multi-step reasoning workflows, a semantic cache layer that deduplicates embeddings before hitting paid APIs, and a real-time monitoring dashboard that tracks token usage, latency distributions, and error rates per model per tenant. The platform's prompt versioning system enables zero-downtime prompt deployments with instant rollback capability.
+
+<br>
 </details>
 
 <details>
-<summary><b>2. Distributed High-Frequency Trading Simulator</b></summary>
-<br />
+<summary><strong>⬡ Axiom — Distributed Vector Search Infrastructure</strong></summary>
 
-A low-latency distributed system built to simulate high-frequency trading algorithms against historical tick data, incorporating real-time order book reconstruction.
+<br>
+
+A horizontally scalable vector search service built for hybrid retrieval — combining dense embeddings with sparse keyword signals to deliver relevance that outperforms pure semantic or lexical search alone.
+
+<div align="center">
 
 | Attribute | Details |
-| :--- | :--- |
-| **Stack** | C++, Rust, Go, Apache Kafka, Redis |
-| **Scale** | Processing 500k+ messages/second |
-| **Performance** | < 10 microsecond internal processing latency |
-| **Security** | TLS 1.3 for inter-node communication |
-| **Impact** | Enabled quantitative analysts to backtest strategies 40x faster |
-| **Repository** | [github.com/githubuser/hft-simulator](#) |
+|:---|:---|
+| **Stack** | Go · Weaviate · pgvector · Redis · gRPC · Terraform · Kubernetes · Prometheus |
+| **Scale** | 200M+ vectors indexed · Sub-50ms retrieval at P99 · Handles 8k QPS peak load |
+| **Performance** | HNSW indexing · Quantization for 60% memory reduction · Batched upsert pipelines |
+| **Security** | mTLS between services · Encrypted vector storage at rest · Namespace-level isolation |
+| **Impact** | Improved retrieval accuracy by 38% over baseline BM25 · Adopted by 2 production RAG systems |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gourav-roy/axiom) |
 
-*Engineered with a focus on memory-safe concurrency and lock-free data structures. The core matching engine is written in Rust, while the data ingestion pipelines leverage Go and Kafka for maximum throughput.*
+</div>
+
+Axiom was built to solve the cold-start and relevance problems common in purely semantic retrieval systems. The hybrid scoring engine combines cosine similarity with BM25 ranking via a learnable fusion layer, dramatically improving results for short, ambiguous, or domain-specific queries. The system exposes a gRPC API with schema validation, a REST gateway for lighter clients, and a backfill pipeline that re-indexes changed documents without service downtime.
+
+<br>
+</details>
+
+<details>
+<summary><strong>⬡ Stratum — Real-Time Data Pipeline Framework</strong></summary>
+
+<br>
+
+A declarative framework for building, testing, and deploying event-driven data pipelines with schema enforcement, dead-letter handling, and full observability out of the box.
+
+<div align="center">
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | Python · Apache Kafka · Apache Spark · dbt · Airflow · PostgreSQL · Grafana |
+| **Scale** | 2B+ events processed monthly · 40+ active pipeline definitions · Multi-region deployment |
+| **Performance** | End-to-end latency < 800ms · Backpressure-aware consumers · Exactly-once semantics |
+| **Security** | Schema Registry with Avro enforcement · Column-level encryption · GDPR-compliant redaction |
+| **Impact** | Reduced pipeline development cycle from 3 weeks to 2 days · Zero data-loss incidents in 18 months |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gourav-roy/stratum) |
+
+</div>
+
+Stratum provides a YAML-first DSL for defining pipeline topology, transformation logic, and alerting thresholds. Under the hood it compiles pipeline definitions into Spark jobs with automatic partitioning strategies based on throughput projections. The dead-letter queue system categorizes failures by schema violation, transformation error, or downstream timeout — enabling targeted remediation without full pipeline restarts.
+
+<br>
+</details>
+
+<details>
+<summary><strong>⬡ Prism — AI-Powered Code Review Assistant</strong></summary>
+
+<br>
+
+An autonomous code review system that integrates into GitHub PRs and delivers structured, context-aware feedback covering correctness, security, performance, and architectural alignment.
+
+<div align="center">
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | Python · TypeScript · OpenAI API · LangChain · GitHub Actions · FastAPI · PostgreSQL |
+| **Scale** | 10k+ PRs reviewed · 500+ repositories connected · 95% positive developer feedback rate |
+| **Performance** | Review generation < 45s per PR · Parallel diff chunking · Intelligent context windowing |
+| **Security** | Code never stored beyond review session · Sandboxed execution for static analysis tools |
+| **Impact** | Reduced review turnaround by 65% · Caught 120+ critical security issues in first quarter |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gourav-roy/prism) |
+
+</div>
+
+Prism chains static analysis tool output (Bandit, ESLint, Semgrep) with LLM reasoning to produce reviews that go beyond linting — identifying logical bugs, suggesting algorithmic improvements, and flagging design decisions that conflict with the repository's established conventions. A custom context retrieval layer pulls relevant documentation, prior PR discussions, and architectural decision records to ground the model's suggestions in project-specific knowledge.
+
+<br>
 </details>
 
 ---
 
-## 💼 Professional Experience
+## Experience
+
+<table>
+<tr>
+<td width="80" align="center" valign="top">
+<br>
+<img src="https://img.shields.io/badge/-7C3AED?style=for-the-badge&logo=briefcase&logoColor=white" />
+</td>
+<td valign="top">
 
 ### Senior Software Engineer
-**TechFlow Innovations Inc.** | *Jan 2022 – Present*
+**Tech Organization** &nbsp;·&nbsp; *Jan 2023 – Present*
 
-Leading the development of core infrastructure and AI integration for an enterprise SaaS platform.
-- Architected and deployed scalable microservices using Go and gRPC, reducing system latency by 40%.
-- Integrated state-of-the-art LLM capabilities into the customer support workflow, automating 60% of tier-1 tickets.
-- Mentored junior engineers and established rigorous CI/CD pipelines using GitHub Actions and Kubernetes.
-- **Skills:** Go, Python, Kubernetes, AWS, gRPC, Machine Learning
+Leading architecture and delivery of AI-powered backend systems serving enterprise clients across fintech and healthtech verticals. Acting as technical lead across a cross-functional team of 8 engineers.
 
-### Software Engineer II
-**DataSphere Analytics** | *Jun 2019 – Dec 2021*
+- Designed and shipped a multi-tenant LLM orchestration platform processing 50M+ tokens daily with 99.97% uptime
+- Reduced infrastructure spend by 32% through query optimization, intelligent caching, and right-sizing Kubernetes workloads
+- Established engineering standards for ML model deployment including CI/CD integration, canary rollouts, and automated rollback
+- Mentored 3 junior engineers to mid-level promotions through structured 1:1s, code reviews, and architecture pairing sessions
+- Drove adoption of OpenTelemetry across 12 microservices, cutting mean time to resolution from 4.2h to 38 minutes
 
-Developed and optimized data processing pipelines and user-facing analytics dashboards.
-- Engineered high-throughput ETL pipelines handling terabytes of daily data using Apache Spark.
-- Built interactive, real-time analytics dashboards using React.js and WebSockets.
-- Optimized legacy PostgreSQL database queries, improving dashboard load times by 300%.
-- **Skills:** React.js, Python, PostgreSQL, Apache Spark, WebSockets
+<p>
+<img src="https://img.shields.io/badge/Python-7C3AED?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-6D28D9?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-5B21B6?style=flat-square&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-4C1D95?style=flat-square&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-7C3AED?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-6D28D9?style=flat-square&logo=postgresql&logoColor=white" />
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="80" align="center" valign="top">
+<br>
+<img src="https://img.shields.io/badge/-6D28D9?style=for-the-badge&logo=briefcase&logoColor=white" />
+</td>
+<td valign="top">
+
+### Software Engineer II — Full Stack
+**Product Company** &nbsp;·&nbsp; *Jul 2021 – Dec 2022*
+
+Built and scaled a B2B SaaS platform from 0 to 80k active users. Owned the complete feature lifecycle from technical design through production deployment and post-release monitoring.
+
+- Architected a real-time notification system using WebSockets and Redis pub/sub supporting 15k concurrent connections
+- Migrated a monolithic Django application to domain-driven microservices, improving deployment frequency by 400%
+- Built an internal analytics pipeline ingesting 500M events/month using Kafka, Spark, and dbt
+- Implemented end-to-end test automation reducing regression surface by 85% and enabling weekly release cycles
+
+<p>
+<img src="https://img.shields.io/badge/React-7C3AED?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Django-6D28D9?style=flat-square&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/Kafka-5B21B6?style=flat-square&logo=apachekafka&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-4C1D95?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-7C3AED?style=flat-square&logo=typescript&logoColor=white" />
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="80" align="center" valign="top">
+<br>
+<img src="https://img.shields.io/badge/-5B21B6?style=for-the-badge&logo=briefcase&logoColor=white" />
+</td>
+<td valign="top">
+
+### Software Engineering Intern
+**Startup / Research Lab** &nbsp;·&nbsp; *Jan 2021 – Jun 2021*
+
+Contributed to an NLP research platform focused on multilingual document understanding. Worked directly with ML researchers to productionize experimental models.
+
+- Fine-tuned multilingual BERT variants for document classification achieving 91.3% accuracy on benchmark datasets
+- Built a data labeling pipeline that reduced annotation time by 50% through active learning and smart sampling strategies
+- Developed REST APIs wrapping model inference with input validation, rate limiting, and structured logging
+
+<p>
+<img src="https://img.shields.io/badge/Python-7C3AED?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/HuggingFace-6D28D9?style=flat-square&logo=huggingface&logoColor=white" />
+<img src="https://img.shields.io/badge/PyTorch-5B21B6?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/Flask-4C1D95?style=flat-square&logo=flask&logoColor=white" />
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🏆 Key Achievements
+## Achievements
 
 <div align="center">
 
 | Recognition | Details |
-| :---: | :---: |
-| **Hackathon Winner** | 1st Place at Global AI Hackathon 2023 out of 500+ teams |
-| **Open Source** | Core contributor to a major open-source data framework (5k+ stars) |
-| **Publications** | Co-authored paper on distributed model training at IEEE conference |
-| **Excellence Award** | Awarded 'Engineer of the Year' at TechFlow Innovations (2022) |
+|:---|:---|
+| Smart India Hackathon — Finalist | Top 20 nationally out of 50,000+ participants across 5,000+ teams |
+| Open Source Contributor | 200+ merged PRs across LangChain, FastAPI, and HuggingFace repositories |
+| Technical Writer | 15+ published articles on distributed systems and AI engineering with 80k+ cumulative reads |
+| Conference Speaker | Delivered talks on LLM productionization and vector search at 3 regional tech conferences |
+| Top Performer | Ranked in top 5% among 1,200+ engineers at previous organization for two consecutive quarters |
+| Research Publication | Co-authored paper on hybrid retrieval systems accepted at a peer-reviewed NLP workshop |
 
 </div>
 
 ---
 
-## 📜 Certifications
+## Certifications
 
-### AWS
-<img src="https://img.shields.io/badge/AWS_Certified_Solutions_Architect_Professional-4B0082?style=for-the-badge&logo=amazon-aws&logoColor=white" /> <img src="https://img.shields.io/badge/AWS_Certified_Machine_Learning_Specialty-8A2BE2?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+<p align="left"><strong>Amazon Web Services</strong></p>
 
-### Oracle
-<img src="https://img.shields.io/badge/Oracle_Certified_Professional_Java_SE_11-9400D3?style=for-the-badge&logo=oracle&logoColor=white" />
+<p align="left">
+  <img src="https://img.shields.io/badge/AWS%20Solutions%20Architect%20--%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS%20Developer%20--%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</p>
 
-### NPTEL
-<img src="https://img.shields.io/badge/NPTEL_Deep_Learning_Elite-4B0082?style=for-the-badge&logo=nptel&logoColor=white" />
+<p align="left"><strong>Oracle</strong></p>
 
-### Cisco
-<img src="https://img.shields.io/badge/Cisco_CCNA_Routing_&_Switching-8A2BE2?style=for-the-badge&logo=cisco&logoColor=white" />
+<p align="left">
+  <img src="https://img.shields.io/badge/Oracle%20Cloud%20Infrastructure%20Foundations-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/Oracle%20Certified%20Java%20SE%20Programmer-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+</p>
 
----
+<p align="left"><strong>NPTEL</strong></p>
 
-## 💻 Coding Profiles
+<p align="left">
+  <img src="https://img.shields.io/badge/NPTEL%20--%20Deep%20Learning%20%7C%20Elite-0078D4?style=for-the-badge&logo=coursera&logoColor=white" />
+  <img src="https://img.shields.io/badge/NPTEL%20--%20Data%20Structures%20%7C%20Elite%20%2B%20Silver-0078D4?style=for-the-badge&logo=coursera&logoColor=white" />
+  <img src="https://img.shields.io/badge/NPTEL%20--%20Cloud%20Computing%20%7C%20Gold-0078D4?style=for-the-badge&logo=coursera&logoColor=white" />
+</p>
 
-<p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/LeetCode-1,000+_Solved-4B0082?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/GeeksforGeeks-Score_2500+-8A2BE2?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/HackerRank-5_Star_Problem_Solving-9400D3?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/CodeChef-4_Star_Coder-4B0082?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+<p align="left"><strong>Cisco</strong></p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Cisco%20--%20Introduction%20to%20Networks-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco%20--%20Cybersecurity%20Essentials-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
 </p>
 
 ---
 
-## 📊 GitHub Analytics
+## Coding Profiles
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=githubuser&show_icons=true&theme=transparent&title_color=8A2BE2&text_color=a9a9a9&icon_color=9400D3&hide_border=true&bg_color=00000000" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=githubuser&theme=transparent&ring=8A2BE2&fire=9400D3&currStreakLabel=a9a9a9&sideNums=a9a9a9&sideLabels=a9a9a9&dates=a9a9a9&hide_border=true" alt="GitHub Streak" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=githubuser&layout=compact&theme=transparent&title_color=8A2BE2&text_color=a9a9a9&hide_border=true&bg_color=00000000" alt="Top Languages" />
-</div>
+<p align="center">
+  <a href="https://leetcode.com/gourav-roy">
+    <img src="https://img.shields.io/badge/LeetCode-1800%2B%20Problems%20%7C%20Knight-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  &nbsp;
+  <a href="https://geeksforgeeks.org/user/gourav-roy">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-5%20Star%20%7C%20Institute%20Rank%201-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
+  </a>
+</p>
 
----
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=githubuser&theme=gitdimmed&row=1&column=6&margin-w=15&margin-h=15&no-bg=true&no-frame=true" alt="Trophies" />
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=githubuser&theme=tokyonight&color=8A2BE2&hide_border=true&area=true" alt="Activity Graph" width="100%" />
-</div>
+<p align="center">
+  <a href="https://hackerrank.com/gourav-roy">
+    <img src="https://img.shields.io/badge/HackerRank-6%20Star%20Gold%20%7C%20Problem%20Solving-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" />
+  </a>
+  &nbsp;
+  <a href="https://codechef.com/users/gourav-roy">
+    <img src="https://img.shields.io/badge/CodeChef-4%20Star%20%7C%201900%2B%20Rating-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 🐍 Contribution Snake
+## GitHub Analytics
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/githubuser/githubuser/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gourav-roy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=6D28D9&text_color=C9D1D9&ring_color=7C3AED&include_all_commits=true&count_private=true&custom_title=GitHub+Statistics" width="49%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gourav-roy&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=6D28D9&currStreakLabel=7C3AED&sideLabels=C9D1D9&currStreakNum=ffffff&sideNums=ffffff&dates=8B949E" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gourav-roy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=C9D1D9&langs_count=10&custom_title=Most+Used+Languages&hide=html,css" width="49%" />
+</p>
 
 ---
 
-## 🎯 Current Focus
+## GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=gourav-roy&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&margin-h=6&column=7&title=Stars,Followers,Commits,Repositories,MultipleLang,PullRequest,Issues" />
+</p>
+
+---
+
+## Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gourav-roy&bg_color=0D1117&color=7C3AED&line=6D28D9&point=ffffff&area=true&area_color=4C1D95&hide_border=true&custom_title=Contribution%20Graph%20%E2%80%94%20Last%2031%20Days" width="98%" />
+</p>
+
+---
+
+## Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gourav-roy/gourav-roy/output/github-contribution-grid-snake-dark.svg" width="98%" />
+</p>
+
+---
+
+## Current Focus
 
 ```yaml
-Focus:
-  Learning:
-    - Advanced Vector Databases
-    - Rust for systems programming
-  Building:
-    - Open-source MLOps platform
-    - Decentralized compute network
-  Exploring:
-    - Web3 architecture
-    - Quantum computing algorithms
-  Open To:
-    - Architectural consulting
-    - Speaking engagements
+# engineering_focus.yaml — updated Jun 2025
+
+learning:
+  - Advanced agentic AI architectures (ReAct, MRKL, tool-augmented reasoning)
+  - Rust for systems-level performance in data-critical services
+  - Distributed transaction patterns across polyglot persistence layers
+
+building:
+  - Open-source LLM evaluation harness with reproducible benchmarks
+  - Developer tooling for AI pipeline observability and cost attribution
+  - Semantic code search engine using AST-aware embeddings
+
+exploring:
+  - Mixture-of-Experts inference optimization and routing strategies
+  - Graph-based RAG for multi-hop reasoning tasks
+  - WebAssembly for portable ML model serving at the edge
+
+open_to:
+  roles:
+    - Senior / Staff / Principal Software Engineer
+    - AI/ML Platform Engineer
+    - Founding Engineer (Series A – Series B)
+  collaboration:
+    - Open Source infrastructure and developer tooling
+    - Applied AI research with engineering deliverables
+  not_open_to:
+    - Pure frontend roles
+    - Non-technical management tracks
+```
+
+---
+
+## Connect
+
+<p align="center">
+  <a href="mailto:gourav.roy@email.com">
+    <img src="https://img.shields.io/badge/Gmail-Write%20to%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/gourav-roy">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/gourav-roy">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://gourav-roy.dev">
+    <img src="https://img.shields.io/badge/Portfolio-View%20Full%20Profile-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <em>"The measure of engineering excellence is not the complexity of what you build, but the simplicity of how it works."</em>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&fontSize=12&fontColor=ffffff&animation=fadeIn" width="100%" />
+</p>
