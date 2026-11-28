@@ -160,11 +160,11 @@ engineer:
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DEMONCODEX&bg_color=161B22&color=F87171&line=DC2626&point=FFFFFF&area=true&area_color=7F1D1D&hide_border=true&custom_title=Contribution%20Activity" width="98%" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DEMONCODEX&theme=tokyonight" width="98%" alt="Contribution Activity" />
 </div>
 
 ---
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Footer" />
+  <img src="./assets/footer.svg?v=2" width="100%" alt="Footer" />
 </div>
