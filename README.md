@@ -20,7 +20,7 @@
 <!-- Live Profile Metrics -->
 <p align="center">
   <img src="https://img.shields.io/github/followers/DEMONCODEX?style=flat-square&color=DC2626&label=Followers&logo=github&logoColor=white" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/DEMONCODEX?style=flat-square&color=B91C1C&label=Stars&logo=github&logoColor=white" alt="Stars" />
+  <img src="https://img.shields.io/badge/Open_Source-Active_Contributor-B91C1C?style=flat-square&logo=github&logoColor=white" alt="Open Source" />
   <img src="https://komarev.com/ghpvc/?username=DEMONCODEX&style=flat-square&color=991B1B&label=Profile+Views" alt="Views" />
 </p>
 
@@ -61,28 +61,28 @@ engineer:
 
 <div align="center">
   <a href="https://github.com/DEMONCODEX/RoboScope-Kit">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DEMONCODEX&repo=RoboScope-Kit&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="RoboScope-Kit" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=DEMONCODEX&repo=RoboScope-Kit&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="RoboScope-Kit" />
   </a>
   <a href="https://github.com/DEMONCODEX/bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DEMONCODEX&repo=bot&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="bot" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=DEMONCODEX&repo=bot&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="bot" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/DEMONCODEX/AgentHaven">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DEMONCODEX&repo=AgentHaven&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="AgentHaven" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=DEMONCODEX&repo=AgentHaven&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="AgentHaven" />
   </a>
   <a href="https://github.com/DEMONCODEX/Stashpad">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DEMONCODEX&repo=Stashpad&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="Stashpad" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=DEMONCODEX&repo=Stashpad&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="Stashpad" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/DEMONCODEX/repowise">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DEMONCODEX&repo=repowise&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="repowise" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=DEMONCODEX&repo=repowise&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="repowise" />
   </a>
   <a href="https://github.com/DEMONCODEX/pyrite">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DEMONCODEX&repo=pyrite&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="pyrite" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=DEMONCODEX&repo=pyrite&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9" width="48%" alt="pyrite" />
   </a>
 </div>
 
@@ -151,12 +151,12 @@ engineer:
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DEMONCODEX&show_icons=true&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9&ring_color=EF4444&include_all_commits=true&count_private=true" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=DEMONCODEX&show_icons=true&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&icon_color=EF4444&text_color=C9D1D9&ring_color=EF4444&include_all_commits=true&count_private=true" width="49%" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=DEMONCODEX&theme=tokyonight&hide_border=true&background=161B22&ring=EF4444&fire=F87171&currStreakLabel=F87171&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" width="49%" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEMONCODEX&layout=compact&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&text_color=C9D1D9&langs_count=8&hide=html,css" width="52%" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DEMONCODEX&layout=compact&theme=tokyonight&hide_border=true&bg_color=161B22&title_color=F87171&text_color=C9D1D9&langs_count=8&hide=html,css" width="52%" alt="Top Languages" />
 </div>
 
 <div align="center">
